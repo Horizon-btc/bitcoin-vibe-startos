@@ -1,13 +1,12 @@
 <p align="center">
-  <img src="icon.png" alt="Bitcoin Knots Logo" width="21%">
+  <img src="icon.png" alt="Bitcoin Vibe Logo" width="21%">
 </p>
 
-# Bitcoin Knots on StartOS
+# Bitcoin Vibe on StartOS
 
 
-[Bitcoin Knots](https://github.com/bitcoinknots/bitcoin) is a derivative of Bitcoin Core with a larger set of policy controls and a built-in wallet surface. 
+[Bitcoin Vibe](https://github.com/bitcoinvibes/bitcoin) is a derivative of Bitcoin Core with a larger set of policy controls and a built-in wallet surface. 
 
-- **Upstream repo:** <https://github.com/bitcoinknots/bitcoin>
-- **Wrapper repo:** <https://github.com/Start9Labs/bitcoin-knots-startos/tree/29.x>
-This package shares the `bitcoind` package ID with [Bitcoin Core](https://github.com/Start9Labs/bitcoin-core-startos), allowing users to switch between flavors while preserving blockchain data and dependent service connections.
+- **Upstream repo:** <https://github.com/bitcoinvibe/bitcoin>
+- **Wrapper repo:** <https://github.com/horizon-btc/bitcoin-vibe-startos/>
 

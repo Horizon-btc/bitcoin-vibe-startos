@@ -1,11 +1,10 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
-import { rm } from 'fs/promises'
-import { bitcoinConfFile } from '../fileModels/bitcoin.conf'
+import { current as knots } from 'bitcoin-knots-startos/startos/versions/current'
 
 export const current = VersionInfo.of({
-  version: '#knots:29.5.1:2',
+  version: '#vibe:29.5.1:2',
   releaseNotes: {
-    en_US: `Update to bitcoinknots v29.5.1.20260508, contain important security fixes.`,
+    en_US: `Initial release at commit def468a6da8652f2b6fb140c4f12e07762304bf7`,
   },
   migrations: {
     up: async ({ effects }) => {},
@@ -19,6 +18,10 @@ export const current = VersionInfo.of({
       ['^#knotsrdts:29.3']: {
         up: async ({ effects }) => {},
       },
+      [knots.options.version]: {
+        up: async ({ effects }) => {},
+        down: async ({ effects }) => {},
+      },
     },
   },
-})
+}).satisfies(knots.options.version)
