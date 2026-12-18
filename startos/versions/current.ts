@@ -2,9 +2,9 @@ import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 import { current as knots } from 'bitcoin-knots-startos/startos/versions/current'
 
 export const current = VersionInfo.of({
-  version: '#vibe:29.5.1:2',
+  version: '#vibe:29.5.1:3',
   releaseNotes: {
-    en_US: `Initial release at commit def468a6da8652f2b6fb140c4f12e07762304bf7`,
+    en_US: `Use blake2b proxy and bump to sdk 5.0.1`,
   },
   migrations: {
     up: async ({ effects }) => {},
