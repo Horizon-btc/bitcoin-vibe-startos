@@ -1,9 +1,9 @@
 export const short = {
-  en_US: 'A Bitcoin Full Node by Bitcoin Knots',
-  es_ES: 'Un nodo completo de Bitcoin por Bitcoin Knots',
-  de_DE: 'Ein Bitcoin Full Node von Bitcoin Knots',
-  pl_PL: 'Pełny węzeł Bitcoina od Bitcoin Knots',
-  fr_FR: 'Un nœud complet de Bitcoin par Bitcoin Knots',
+  en_US: 'A Bitcoin Full Node by Bitcoin Vibe',
+  es_ES: 'Un nodo completo de Bitcoin por Bitcoin Vibe',
+  de_DE: 'Ein Bitcoin Full Node von Bitcoin Vibe',
+  pl_PL: 'Pełny węzeł Bitcoina od Bitcoin Vibe',
+  fr_FR: 'Un nœud complet de Bitcoin par Bitcoin Vibe',
 }
 
 export const long = {

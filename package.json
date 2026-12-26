@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "@start9labs/start-sdk": "5.0.1",
+    "bitcoin-knots-startos": "github:horizon-btc/knots-startos#master",
     "diskusage": "^1.2.0",
     "i2pd-startos": "github:Start9Labs/i2pd-startos#master",
     "tor-startos": "github:Start9Labs/tor-startos#next"

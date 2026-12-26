@@ -1,15 +1,14 @@
-import { FileHelper, IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
-import { rm } from 'fs/promises'
+import { FileHelper, VersionInfo } from '@start9labs/start-sdk'
 import { bitcoinConfFile } from '../fileModels/bitcoin.conf'
 import { rpcBindingBeforeRest } from './rpcBinding'
+import { current as knots } from 'bitcoin-knots-startos/startos/versions/current'
 
 const bitcoinConfText = FileHelper.string(bitcoinConfFile.path)
 
 export const current = VersionInfo.of({
-  // bump from 5 -> 14 for fork reconciliation.
-  version: '#knots:29.5.1:14',
+  version: '#vibe:29.5.1:4',
   releaseNotes: {
-    en_US: `When Bitcoin stops because its block data or databases are corrupt, StartOS now shows a task to run the reindex that repairs it, instead of restarting Bitcoin repeatedly.`,
+    en_US: `Rebase on Bitcoin Knots package and update to commit ada29f1f772bf4af70558aaa9210eb8ecf89ba49`,
   },
   migrations: {
     up: async ({ effects }) => {},
@@ -29,6 +28,10 @@ export const current = VersionInfo.of({
       ['^#knotsrdts:29.3']: {
         up: async ({ effects }) => {},
       },
+      [knots.options.version]: {
+        up: async ({ effects }) => {},
+        down: async ({ effects }) => {},
+      },
     },
   },
-})
+}).satisfies(knots.options.version)
